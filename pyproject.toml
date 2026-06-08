@@ -1,0 +1,16 @@
+[project]
+name = "hawk-nonce-probe"
+version = "0.1.0"
+description = "Single-sample fresh-nonce arithmetic task for verifying a live Hawk instance."
+requires-python = ">=3.11"
+dependencies = ["inspect-ai"]
+
+[project.entry-points.inspect_ai]
+hawk_nonce_probe = "hawk_nonce_probe"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hawk_nonce_probe"]
